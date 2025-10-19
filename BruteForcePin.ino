@@ -1,10 +1,10 @@
-#define START_PIN 70
+#define START_PIN 170
 
 #define BUTTON_P 9
 #define BUTTON_UP 8
 #define OUT_POWER 10
-#define PRESSED_MS 100
-#define AFTER_MS 150
+#define PRESSED_MS 75
+#define AFTER_MS 125
 #define POWER_RESET_MS 60000UL  // 60 seconds
 
 int GetDigit(int number, int digit_index)
@@ -27,6 +27,7 @@ void PowerOff(void) {
 }
 
 void EnterPin(int pin) {
+  delay(500);
   digitalWrite(BUTTON_P, HIGH);
   delay(2000);
   digitalWrite(BUTTON_P, LOW);
